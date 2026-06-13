@@ -1,0 +1,9 @@
+1. No exponer datos personales: Evitar compartir información privada como cédulas, direcciones o teléfonos, usando solo datos ficticios o generales.
+
+2. Proteger credenciales: Mantener claves, tokens y accesos en lugares seguros, sin publicarlos ni compartirlos con terceros.
+
+3. Usar conexiones seguras: Preferir protocolos cifrados como HTTPS para evitar que la información sea interceptada.
+
+4. Registrar accesos: Llevar un historial de ingresos y acciones para detectar ingresos indebidos o comportamientos anómalos.
+
+5. Limitar acceso a información sensible: Aplicar el principio de mínimo privilegio, para que cada usuario solo vea lo que necesita para su función.

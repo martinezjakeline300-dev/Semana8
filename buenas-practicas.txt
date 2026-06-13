@@ -1,0 +1,4 @@
+echo "1. Proteger contraseñas: usar combinaciones largas y seguras, evitando datos personales fáciles de adivinar." > buenas-practicas.txt
+echo "2. No compartir credenciales: mantener claves, tokens y accesos solo para uso propio, sin enviarlas por mensajes o redes públicas." >> buenas-practicas.txt
+echo "3. Mantener software actualizado: instalar las últimas versiones y parches de seguridad para corregir fallos y vulnerabilidades." >> buenas-practicas.txt
+cat buenas-practicas.txt

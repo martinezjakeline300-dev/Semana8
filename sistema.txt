@@ -1,0 +1,3 @@
+-  uname -a : Muestra todos los detalles del sistema operativo: versión del kernel, arquitectura del procesador, nombre del equipo, fecha de compilación y tipo de sistema.
+
+-  whoami : Indica el nombre del usuario con el que estamos iniciados en la sesión actual de la terminal.
